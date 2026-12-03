@@ -1,0 +1,9 @@
+/* Paleta da Dra. Tayná: nude e marrom das fotos e da marca */
+:root {
+  --brand: #6e5146; --brand-strong: #5b4239; --brand-deep: #45322b; --gold: #f1dfd2; --accent: #c89a83; --wine: #2b1f1a; --wine-deep: #1d1512;
+  --bg-1: #fcfaf9; --bg-2: #f6f0ed; --bg-3: #ebe0da; --bg-4: #5b4239; --bg-5: #4b3730; --bg-6: #45322b; --bg-7: #2f221d;
+  --text: #271e1b; --text-muted: #5c4f4a; --text-on-dark: #fbf8f6; --text-on-dark-muted: #eadcd4; --line: #eee5e0;
+  --font-title: 'Cormorant Garamond', Georgia, serif;
+  --font-body: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --radius: 18px; --radius-lg: 28px; --shadow: 0 10px 30px rgba(30, 30, 40, .12); --container: 1160px; --section-y: clamp(44px, 5vw, 68px);
+}
